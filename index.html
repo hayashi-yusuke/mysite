@@ -4,28 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width", initial-scale=1.0>
     <title>Mysite</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">"
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   </head>
   <body>
 
   <header>
-    <img src="img/logo.png" alt="MySite">
-    <nav>
-      <ul>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#feature">Feature</a></li>
-        <li><a href="#profile">Profile</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+    <nav class="navbar navbar-expand-md">
+      <div class="container-fluid">
+
+        <a class="navbar-brand" href="#mv">
+          <img src="img/logo.png" alt="MySite">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#feature">Feature</a></li>
+            <li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div> 
+
+      </div>
     </nav>
   </header>
 
 
-    <div id="mv"></div>
+    <div id="mv">
+      <h1>Lorem Ipsum</h1>
+      <p>simply dummy text of the printing</p>
+    </div>
 
     <section id="portfolio">
       <h2>Portfolio</h2>
+      <p>It is a long established fact that a reader will be distracted by the readable<br>
+        content of a page when looking at its layout.<br>
+        The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters</p>
       <div class="portfolio-list">
         <div class="portfolio-item" style="background-image: url(img/sketch.jpg);"></div>
         <div class="portfolio-item" style="background-image: url(img/websuku.png);"></div>
@@ -38,51 +58,69 @@
 
     <section id="feature">
       <h2>Feature</h2>
+      <p>It is a long established fact that a reader will be distracted by the readable<br>
+        content of a page when looking at its layout.<br>
+        The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters</p>
       <div class="feature-list">
         <div class="feature-item">
           <i class="fa-solid fa-code fa-3x"></i>
           <h3>Strength1</h3>
-          <p>テキストをここに入力してください。</p>
+          <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur</p>
         </div>
         <div class="feature-item">
           <i class="fa-solid fa-star fa-3x"></i>
           <h3>Strength2</h3>
-          <p>テキストをここに入力してください。</p>
+          <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur</p>
         </div>
         <div class="feature-item">
           <i class="fa-solid fa-heart fa-3x"></i>
           <h3>Strength3</h3>
-          <p>テキストをここに入力してください。</p>
+          <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur</p>
         </div>
       </div>
     </section>
 
-    <section id="profile"></section>
+    <section id="profile">
       <h2>Profile</h2>
-      <p>自己紹介をここに書いてください。</p>
+      <p class="profile-intro">It is a long established fact that a reader will be distracted by the readable<br>
+        content of a page when looking at its layout.<br>
+        The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters</p>
+      <div class="profile-content">
+        <div class="profile-img">
+          <img src="img/my-icon.jpg" alt="profile">
+        </div>
+        <div class="profile-text">
+          <h3>MyName</h3>
+          <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur</p>
+          <h3>MySkills</h3>
+          <p>HTML/CSS,JavaScript,jQuery,PhotoShop</p>
+        </div>
+      </div>
     </section>
 
     <section id="contact">
-    <h2>Contact</h2>
-    <div class="contact-list">
-      <div class="contact-item">
-        <i class="fa-solid fa-envelope fa-2x"></i>
-        <p>Mail</p>
+      <h2>Contact</h2>
+      <p>It is a long established fact that a reader will be distracted by the readable<br>
+        content of a page when looking at its layout.<br>
+        The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters</p>
+      <div class="contact-list">
+        <div class="contact-item">
+          <p>Mail</p>
+          <p>xxx@xxx.com</p>
+          <p>Tel</p>
+          <p>000-0000-0000</p>
+        </div>
+        <div class="contact-item">
+          <i class="fa-brands fa-x-twitter fa-2x"></i>
+          <p>SNS</p>
+        </div>
       </div>
-      <div class="contact-item">
-        <i class="fa-solid fa-phone fa-2x"></i>
-        <p>Tel</p>
-      </div>
-      <div class="contact-item">
-        <i class="fa-brands fa-x-twitter fa-2x"></i>
-        <p>SNS</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
   <footer>
     <p>&copy; 2024 MySite</p>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

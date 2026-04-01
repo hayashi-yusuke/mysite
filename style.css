@@ -3,3 +3,180 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+body {
+  font-family: sans-serif;
+  color: #333;
+}
+
+header {
+  height: 70px;
+  background-color: #ec715f;
+  width: 100%;
+}
+
+.navbar {
+  height: 70px;
+}
+
+.navbar .container-fluid {
+  max-width: 1024px;
+  margin: 0 auto;
+  height: 70px;
+}
+
+header img {
+  height: 70px;
+}
+
+.navbar-collapse {
+  flex-grow: 0 !important;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  font-size: 16px;
+}
+
+.nav-link {
+  color: #fff !important;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+}
+
+#mv {
+  height: 650px;
+  background-image: url(img/mv.png);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; 
+}
+
+#mv h1 {
+  font-size: 64px;
+    color: #fff;
+}
+
+#mv p {
+  font-size: 20px;
+    color: #fff;
+}
+
+section {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+#portfolio {
+  background-color: #eceff1;
+}
+
+section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.portfolio-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 920px;
+  margin: 0 auto; 
+}
+
+.portfolio-item {
+  width: calc(100% / 3);
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+}
+
+#feature {
+  background-color: #fff;
+}
+
+.feature-list {
+  display: flex;
+  justify-content: center;
+  width: 980px;
+  gap: 60px;
+}
+
+.feature-item {
+  width: 200px;
+}
+
+.feature-item i {
+  font-size: 60px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.feature-item h3 {
+  margin-bottom: 10px;
+}
+
+#profile {
+  background-color: #eceff1;
+  margin: 0 auto;
+}
+
+.profile-intro {
+  max-width: 700px;
+  margin: 0 auto 60px;
+}
+
+.profile-content {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  text-align: left;
+}
+
+.profile-img img {
+  width: 250px;
+}
+
+.profile-text h3 {
+  margin-bottom: 10px;
+  margin-top: 30px;
+}
+
+.profile-text p {
+  margin-bottom: 10px;
+}
+
+#contact {
+  background-color: #f7f7f7;
+}
+
+.contact-list {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+.contact-item {
+  text-align: center;
+}
+
+.contact-item i {
+  font-size: 40px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: #ec715f;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
