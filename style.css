@@ -36,8 +36,13 @@ header img {
 nav ul {
   display: flex;
   list-style: none;
-  gap: 30px;
   font-size: 16px;
+  padding: 0;
+}
+
+.navbar-nav .nav-link {
+  color: #fff !important;
+  padding: 0 30px !important;
 }
 
 .nav-link {
@@ -55,19 +60,21 @@ nav a {
   background-size: cover;
   background-position: center;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
   flex-direction: column; 
+  padding-top: 200px;
 }
 
 #mv h1 {
   font-size: 64px;
-    color: #fff;
+  color: #fff;
 }
 
 #mv p {
   font-size: 20px;
-    color: #fff;
+  padding-top: 10px;
+  color: #fff;
 }
 
 section {
@@ -79,9 +86,20 @@ section {
   background-color: #eceff1;
 }
 
-section h2 {
+#portfolio h2 {
+  display: inline-block;
+  padding-bottom: 8px;
   font-size: 32px;
   margin-bottom: 40px;
+}
+
+#portfolio h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  background-color: #ec715f;
+  margin: 8px auto 0;
 }
 
 .portfolio-list {
@@ -90,10 +108,11 @@ section h2 {
   justify-content: center;
   width: 920px;
   margin: 0 auto; 
+  gap: 10px;
 }
 
 .portfolio-item {
-  width: calc(100% / 3);
+  width: 300px;
   height: 250px;
   background-size: cover;
   background-position: center;
@@ -103,15 +122,32 @@ section h2 {
   background-color: #fff;
 }
 
+#feature h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  background-color: #ec715f;
+  margin: 8px auto 0;
+}
+
+#feature p {
+  font-size: 16px;
+  color: #000000;
+  line-height: 1.6;
+  margin: 30px auto;
+}
+
 .feature-list {
   display: flex;
   justify-content: center;
   width: 980px;
-  gap: 60px;
+  margin: 0 auto;
+  gap: 10px;
 }
 
 .feature-item {
-  width: 200px;
+  width: 320px;
 }
 
 .feature-item i {
@@ -129,9 +165,25 @@ section h2 {
   margin: 0 auto;
 }
 
+.profile-inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 40px;
+  text-align: center;
+}
+
+#profile h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  background-color: #ec715f;
+  margin: 8px auto 0;
+}
+
 .profile-intro {
-  max-width: 700px;
-  margin: 0 auto 60px;
+  margin: 30px auto;
+  font-size: 16px;
 }
 
 .profile-content {
@@ -141,27 +193,61 @@ section h2 {
   text-align: left;
 }
 
+.profile-img {
+  width: 50%; /* 左半分 */
+  display: flex;
+  justify-content: center;
+}
+
 .profile-img img {
   width: 250px;
+  border-radius: 50%;   /* 丸くする */
+  object-fit: cover;    /* 画像を丸の中にきれいに収める */
 }
 
 .profile-text h3 {
   margin-bottom: 10px;
-  margin-top: 30px;
+  font-size: 20px;
 }
 
 .profile-text p {
   margin-bottom: 10px;
+  font-size: 16px;
+}　　
+
+.profile-text {
+  width: 50%; /* 右半分 */
 }
 
-#contact {
-  background-color: #f7f7f7;
+#contact h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  background-color: #ec715f;
+  margin: 8px auto 30px;
 }
 
 .contact-list {
   display: flex;
   justify-content: center;
-  gap: 80px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-left {
+  display: flex;
+  gap: 20px;
+  width: 400px;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.contact-right {
+  width: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .contact-item {
